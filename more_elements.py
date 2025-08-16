@@ -12,13 +12,12 @@ name_entry = Entry()
 
 def display():
     name = name_entry.get()
-    global Message
 
     greet = "Hello " + name + "!\n"
 
+
     text_box.insert(END, greet)
-    text_box.insert(END, Message)
-    text_box.insert(END, date.today())
+    text_box.insert(END, str(date.today()) + "\n")
 
 text_box = Text(height=3)
 
